@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuarios</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body class= "body1">
+<header class="header">
+    <h1>Menú principal del proyecto</h1>
+
+<nav class="navbar">
+    <ul class="menu">
+
+        <!-- PRODUCTOS -->
+        <li class="dropdown">
+            <a href="#">Productos</a>
+            <ul class="submenu">
+                <li><a href="productos-agregar.html">Agregar producto</a></li>
+                <li><a href="productos-detalle.html">Detalle de productos</a></li>
+                <li><a href="productos-editar.html">Editar producto</a></li>
+                <li><a href="productos-eliminar.html">Eliminar producto</a></li>
+            </ul>
+        </li>
+
+        <!-- PROVEEDORES -->
+        <li class="dropdown">
+            <a href="#">Proveedores</a>
+            <ul class="submenu">
+                <li><a href="proveedor-agregar.html">Agregar proveedor</a></li>
+                <li><a href="proveedor-detalle.html">Detalle de proveedores</a></li>
+                <li><a href="proveedor-editar.html">Editar proveedor</a></li>
+                <li><a href="proveedor-eliminar.html">Eliminar proveedor</a></li>
+            </ul>
+        </li>
+
+        <!-- VENTAS -->
+        <li class="dropdown">
+            <a href="#">Ventas</a>
+            <ul class="submenu">
+                <li><a href="ventas-agregar.html">Ventas agregadas</a></li>
+                <li><a href="ventas-detalle.html">Detalle de ventas</a></li>
+                <li><a href="ventas-editar.html">Editar venta</a></li>
+                <li><a href="ventas-eliminar.html">Eliminar venta</a></li>
+            </ul>
+        </li>
+
+        <!-- USUARIOS -->
+        <li class="dropdown">
+            <a href="#">Usuarios</a>
+            <ul class="submenu">
+                <li><a href="usuarios-agregar.html">Agregar usuario</a></li>
+                <li><a href="usuarios-detalle.html">Detalle de usuarios</a></li>
+                <li><a href="usuarios-editar.html">Editar usuario</a></li>
+                <li><a href="usuarios-eliminar.html">Eliminar usuario</a></li>
+            </ul>
+        </li>
+
+    </ul>
+</nav>
+
+</header>
+
+    <div class="container bg-white p-4 rounded shadow" style="max-width: 720px;">
+        <h1 class="text-center mb-4">Agregar usuario</h1>
+
+        <div class="row">
+            <div class="col-md-5 mb-3">
+                <label for="nombre" class="form-label">Nombre:</label>
+                <input type="text" class="form-control" id="nombre" placeholder="Ingresa el nombre">
+            </div>
+
+            <div class="col-md-5 mb-3">
+                <label for="apellido" class="form-label">Apellido:</label>
+                <input type="text" class="form-control" id="apellido" placeholder="Ingresa el apellido">
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label for="correo" class="form-label">Correo:</label>
+            <input type="text" class="form-control" id="comentario" rows="3" placeholder="Ingresa el correo electronico">
+        </div>
+
+        <div class="mb-3">
+            <label for="password" class="form-label">Contraseña:</label>
+            <input type="password" class="form-control" id="password" name="password" required minlength="6" placeholder="Mínimo 6 caracteres">
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label for="rol" class="form-label">Rol:</label>
+            <select class="form-select" id="rol">
+                <option value="">-- Selecciona un nivel --</option>
+                <option value="Administrador">Administrador</option>
+                <option value="Vendedor">Vendedor</option>
+                <option value="Cajero">Cajero</option>
+            </select>
+        </div>
+
+        <button class="btn btn-primary" onclick="regitrarValores()">Registrar usuario</button>
+
+    </div>
+
+
+
+    <footer>
+        <p>&copy; 2025 - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+
+
+
+</html>

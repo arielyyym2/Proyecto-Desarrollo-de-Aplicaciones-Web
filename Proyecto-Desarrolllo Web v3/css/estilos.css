@@ -1,0 +1,246 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 0;
+}
+
+/* HEADER */
+header {
+    background: #E60012;
+    padding: 1.5em;
+    text-align: center;
+    color: #ffffff;
+    border-bottom: 1px solid #444;
+}
+
+.contenedor {
+    width: 60%;
+    margin: 40px auto;   
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+  table {
+      width: 100%;
+      margin-top: 20px;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f2f2f2;
+    }
+
+    .acciones {
+      text-align: center;
+    }
+
+.icono {
+      font-size: 18px;
+      margin: 0 8px;
+      cursor: pointer;
+    }
+
+    .icono.ver {
+      color: #007bff;
+    }
+
+    .icono.ver:hover {
+      color: #0056b3;
+    }
+
+
+button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #218838;
+    }
+.btn-eliminar {
+      margin-top: 20px;
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      background-color: #e60000; 
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    } 
+
+    .btn-eliminar:hover{
+       background-color: #8b0000;
+    }
+
+/* NAV */
+nav {
+    background: #E60012;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;                    /* IMPORTANTE para evitar huecos */
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+}
+
+nav ul li {
+    position: relative;
+}
+
+/* BOTONES */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 1em 0.5em;            /* Aumenta área hover */
+    display: block;
+    text-align: left;
+}
+
+/* SUBMENÚ */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    background: #ffffff;
+    border: 1px solid #ccc;
+    min-width: 160px;
+
+    padding: 0;
+    margin: 0;
+
+    z-index: 1000;
+}
+
+/* Ítems dentro del submenu */
+.submenu li {
+    width: 100%;
+}
+
+.submenu a {
+    padding: 0.7em 1em;
+    color: #000;
+    display: block;
+    white-space: nowrap;
+}
+
+/* MOSTRAR SUBMENÚ */
+nav ul li:hover .submenu {
+    display: block;
+}
+
+footer{
+    margin-top: auto;
+}
+
+.body1 {
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+.container {
+  
+  background: #ffffff;
+  padding: 3em;
+  border-radius: 15px;
+  width: 640px;
+  margin: 50px auto;        /* ← Centra horizontalmente */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  height: 500px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.col-md-5,
+.col-md-2,
+.col-md-6 {
+  flex: 1;
+  min-width: 160px;
+}
+
+.col-md-5 { max-width: 30%; }
+.col-md-2 { max-width: 20%; }
+.col-md-6 { max-width: 40%; }
+
+.form-label {
+  display: block;
+  margin-bottom: 0.3em;
+  font-weight: bold;
+}
+
+.form-control,
+.form-select,
+textarea {
+  width: 85%;
+  padding: 0.6em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+
+
+.btn-primary {
+  background: #0d6efd;
+  border: none;
+  color: white;
+  transition: 0.2s ease;
+}
+
+
+

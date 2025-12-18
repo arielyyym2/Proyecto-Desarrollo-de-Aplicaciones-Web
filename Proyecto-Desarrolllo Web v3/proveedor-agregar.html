@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar Proveedor</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <style>
+        .main-content {
+            padding: 20px 0;
+            margin-top: 20px;
+        }
+        .form-container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+
+<body>
+<header class="header">
+    <h1>Menú principal del proyecto</h1>
+    <nav class="navbar">
+        <ul class="menu">
+            <!-- PRODUCTOS -->
+            <li class="dropdown">
+                <a href="#">Productos</a>
+                <ul class="submenu">
+                    <li><a href="productos-agregar.html">Agregar producto</a></li>
+                    <li><a href="productos-detalle.html">Detalle de productos</a></li>
+                    <li><a href="productos-editar.html">Editar producto</a></li>
+                    <li><a href="productos-eliminar.html">Eliminar producto</a></li>
+                </ul>
+            </li>
+
+            <!-- PROVEEDORES -->
+            <li class="dropdown">
+                <a href="#">Proveedores</a>
+                <ul class="submenu">
+                    <li><a href="proveedor-agregar.html">Agregar proveedor</a></li>
+                    <li><a href="proveedor-detalle.html">Detalle de proveedores</a></li>
+                    <li><a href="proveedor-editar.html">Editar proveedor</a></li>
+                    <li><a href="proveedor-eliminar.html">Eliminar proveedor</a></li>
+                </ul>
+            </li>
+
+            <!-- VENTAS -->
+            <li class="dropdown">
+                <a href="#">Ventas</a>
+                <ul class="submenu">
+                    <li><a href="ventas-agregar.html">Agregar venta</a></li>
+                    <li><a href="ventas-detalle.html">Detalle de ventas</a></li>
+                    <li><a href="ventas-editar.html">Editar venta</a></li>
+                    <li><a href="ventas-eliminar.html">Eliminar venta</a></li>
+                </ul>
+            </li>
+
+            <!-- USUARIOS -->
+            <li class="dropdown">
+                <a href="#">Usuarios</a>
+                <ul class="submenu">
+                    <li><a href="usuarios-agregar.html">Agregar usuario</a></li>
+                    <li><a href="usuarios-detalle.html">Detalle de usuarios</a></li>
+                    <li><a href="usuarios-editar.html">Editar usuario</a></li>
+                    <li><a href="usuarios-eliminar.html">Eliminar usuario</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+    <main class="main-content">
+        <div class="form-container">
+            <h1 class="text-center mb-4">Agregar Proveedor</h1>
+
+            <div class="form-group">
+                <label for="id_proveedor" class="form-label">ID del proveedor:</label>
+                <input type="number" class="form-control" id="id_proveedor" placeholder="Ingresa el ID" min="1">
+            </div>
+
+            <div class="form-group">
+                <label for="empresa" class="form-label">Nombre de la empresa:</label>
+                <input type="text" class="form-control" id="empresa" placeholder="Ingresa el nombre de la empresa">
+            </div>
+
+            <div class="form-group">
+                <label for="contacto" class="form-label">Nombre del contacto principal:</label>
+                <input type="text" class="form-control" id="contacto" placeholder="Ingresa el nombre del contacto">
+            </div>
+
+            <div class="form-group">
+                <label for="telefono" class="form-label">Teléfono:</label>
+                <input type="number" class="form-control" id="telefono" placeholder="Ingresa un numero de contacto" min="1">
+            </div>
+
+            <div class="form-group">
+                <label for="email" class="form-label">Email:</label>
+                <input type="email" class="form-control" id="email" placeholder="Ingresa el correo">
+            </div>
+
+            <div class="text-center">
+                <button class="btn btn-primary" onclick="registrarProveedor()" style="padding: 10px 30px; margin-top: 1rem;">Registrar proveedor</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Todos los derechos reservados</p>
+    </footer>
+
+    <script>
+        function registrarProveedor() {
+            
+            alert('Proveedor registrado correctamente');
+        }
+    </script>
+</body>
+</html>

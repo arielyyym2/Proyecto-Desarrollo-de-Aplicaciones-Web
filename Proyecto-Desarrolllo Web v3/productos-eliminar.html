@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuarios</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+<header class="header">
+    <h1>Menú principal del proyecto</h1>
+    <script src="https://kit.fontawesome.com/e68fc070ec.js" crossorigin="anonymous"></script>
+<nav class="navbar">
+    <ul class="menu">
+
+        <!-- PRODUCTOS -->
+        <li class="dropdown">
+            <a href="#">Productos</a>
+            <ul class="submenu">
+                <li><a href="productos-agregar.html">Agregar producto</a></li>
+                <li><a href="productos-detalle.html">Detalle de productos</a></li>
+                <li><a href="productos-editar.html">Editar producto</a></li>
+                <li><a href="productos-eliminar.html">Eliminar producto</a></li>
+            </ul>
+        </li>
+
+        <!-- PROVEEDORES -->
+        <li class="dropdown">
+            <a href="#">Proveedores</a>
+            <ul class="submenu">
+                <li><a href="proveedor-agregar.html">Agregar proveedor</a></li>
+                <li><a href="proveedor-detalle.html">Detalle de proveedores</a></li>
+                <li><a href="proveedor-editar.html">Editar proveedor</a></li>
+                <li><a href="proveedor-eliminar.html">Eliminar proveedor</a></li>
+            </ul>
+        </li>
+
+        <!-- VENTAS -->
+        <li class="dropdown">
+            <a href="#">Ventas</a>
+            <ul class="submenu">
+                <li><a href="ventas-agregar.html">Agregar venta</a></li>
+                <li><a href="ventas-detalle.html">Detalle de ventas</a></li>
+                <li><a href="ventas-editar.html">Editar venta</a></li>
+                <li><a href="ventas-eliminar.html">Eliminar venta</a></li>
+            </ul>
+        </li>
+
+        <!-- USUARIOS -->
+        <li class="dropdown">
+            <a href="#">Usuarios</a>
+            <ul class="submenu">
+                <li><a href="usuarios-agregar.html">Agregar usuario</a></li>
+                <li><a href="usuarios-detalle.html">Detalle de usuarios</a></li>
+                <li><a href="usuarios-editar.html">Editar usuario</a></li>
+                <li><a href="usuarios-eliminar.html">Eliminar usuario</a></li>
+            </ul>
+        </li>
+
+    </ul>
+</nav>
+
+</header> 
+
+<div class="contenedor">
+  <h1>Eliminar Productos</h1>
+
+  <table id="tablaProductos">
+    <thead>
+      <tr>
+        <th>Nombre del producto</th>
+        <th>Precio</th>
+        <th>Categoria</th>
+        <th>Stock</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Lapiz Mongol</td>
+        <td>0.25</td>
+        <td>Util Escolar</td>
+        <td>100</td>
+        <td class="acciones">
+          <button class="btn-eliminar">Eliminar</button>
+        </td>
+      </tr>
+      <tr>
+        <td>Cuaderno Norma 1 Linea</td>
+        <td>1.50</td>
+        <td>Cuadernos</td>
+        <td>50</td>
+        <td class="acciones">
+         <button class="btn-eliminar">Eliminar</button>
+        </td>
+      </tr>
+      <tr>
+        <td>Lapices de colores Norma</td>
+        <td>3.75</td>
+        <td>Util Escolar</td>
+        <td>20</td>
+        <td class="acciones">
+          <button class="btn-eliminar">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>

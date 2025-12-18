@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Ventas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="header">
+    <h1>Menú principal del proyecto</h1>
+
+
+<nav class="navbar">
+    <ul class="menu">
+        <!-- PRODUCTOS -->
+        <li class="dropdown">
+            <a href="#">Productos</a>
+            <ul class="submenu">
+                <li><a href="productos-agregar.html">Agregar producto</a></li>
+                <li><a href="productos-detalle.html">Detalle de productos</a></li>
+                <li><a href="productos-editar.html">Editar producto</a></li>
+                <li><a href="productos-eliminar.html">Eliminar producto</a></li>
+            </ul>
+        </li>
+        <!-- PROVEEDORES -->
+        <li class="dropdown">
+            <a href="#">Proveedores</a>
+            <ul class="submenu">
+                <li><a href="proveedor-agregar.html">Agregar proveedor</a></li>
+                <li><a href="proveedor-detalle.html">Detalle de proveedores</a></li>
+                <li><a href="proveedor-editar.html">Editar proveedor</a></li>
+                <li><a href="proveedor-eliminar.html">Eliminar proveedor</a></li>
+            </ul>
+        </li>
+        <!-- VENTAS -->
+        <li class="dropdown">
+            <a href="#">Ventas</a>
+            <ul class="submenu">
+                <li><a href="ventas-agregar.html">Agregar venta</a></li>
+                <li><a href="ventas-detalle.html">Ventas agregadas</a></li>
+                <li><a href="ventas-editar.html">Editar venta</a></li>
+                <li><a href="ventas-eliminar.html">Eliminar venta</a></li>
+            </ul>
+        </li>
+        <!-- USUARIOS -->
+        <li class="dropdown">
+            <a href="#">Usuarios</a>
+            <ul class="submenu">
+                <li><a href="usuarios-agregar.html">Agregar usuario</a></li>
+                <li><a href="usuarios-detalle.html">Detalle de usuarios</a></li>
+                <li><a href="usuarios-editar.html">Editar usuario</a></li>
+                <li><a href="usuarios-eliminar.html">Eliminar usuario</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+</header>
+<div class="contenedor">
+  <h1>Eliminar Productos</h1>
+
+  <table class="tabla-eliminar">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre Producto</th>
+        <th>Cantidad</th>
+        <th>Precio Unitario</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Cuaderno universitario</td>
+        <td>10</td>
+        <td>1.50</td>
+        <td>
+          <button class="btn-eliminar">Eliminar</button>
+        </td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Pluma</td>
+        <td>50</td>
+        <td>0.35</td>
+        <td>
+          <button class="btn-eliminar">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="total-general">
+    <label>Total General: </label>
+    <input type="text" id="totalGeneral" readonly value="0.00">
+</div>
+</div>
